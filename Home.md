@@ -1,1 +1,1 @@
-Welcome to the nprintML wiki!
+nPrintML bridges the gap between nPrint, which generates standard packet fingerprints, and AutoML. This bridge enables users to perform optimized, state of the art traffic analysis in a single program call. For a broad overview of the project, and the original nPrint paper, see [nPrint's homepage](https://nprint.github.io/nprint/).
